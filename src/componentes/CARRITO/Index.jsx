@@ -21,6 +21,8 @@ export function Index() {
     merchant_order_id: 'null'
   })
 
+  const [ errorPago, setErrorPago ] = useState(false)
+
   const navigate = useNavigate()
 
   const dispatch = useDispatch()
@@ -144,6 +146,25 @@ export function Index() {
   }
   */}
 
+  async function enviarPedido() {
+      //if(confirm('¿Está seguro de generar el pedido?')) {
+      //const pedido = { fyh: new Date().toLocaleString(), pedido: carrito }
+      const compra = {};
+      console.log('carrito', carrito)
+      if(carrito.length > 0)
+      {
+        const pedido = { fyh: new Date().toLocaleString(), compra, pedido: carrito }
+        console.log(pedido)
+        console.error('Enviar pedido...')
+        await servicioCarrito.enviar(pedido)
+        console.warn('Pedido recibido!')
+        setCarrito([])
+        setPagar(false)
+      }
+      //}
+  }
+ 
+
   function incrementarItem(id) {
     console.log('incrementarItem', id)
     const carritoClon = [...carrito]
@@ -200,6 +221,7 @@ export function Index() {
 
   const onError = error => {
     console.error('onError', error.message)
+    setErrorPago(true)
   }
   
   const onSubmit = () => {
@@ -338,6 +360,19 @@ export function Index() {
                     }
                   </td>
                 </tr>
+                { errorPago
+                ?
+                <tr>
+                  <td>
+                        <span>En caso de error en la generación del pago. Puede enviar la compra igualmente si lo desea.</span>
+                        <br></br>
+                        <button onClick={() => {
+                            enviarPedido()
+                        }}>Enviar Compra</button>
+                  </td>
+                </tr>
+                : ''
+                }
               </table>
             </div>
           </>
