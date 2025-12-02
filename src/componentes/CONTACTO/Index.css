@@ -1,0 +1,100 @@
+
+/* -------------------------------- */
+/*     Maquetado del formulario     */
+/* -------------------------------- */
+.contacto .form {
+    background-color: #575757;
+    width: 80%;
+    margin: 20px auto;
+    padding: 30px;
+    color: white;
+    border-radius: 20px;
+}
+
+.contacto .input-group{
+    text-align: center;
+    padding: 3px;
+}
+
+.contacto label {
+    text-transform: capitalize;
+    display: block;
+    margin-bottom: 5px;
+    color: white;
+    font-weight: bold;
+    font-size: 1.1rem;    
+}
+
+.contacto label[for="newsletter"] {
+    display: inline-block;
+    margin: 10px 0;
+}
+
+.contacto button {
+  margin: 20px 0;
+  background-color: #3498db;
+  color: white;
+  border: none;
+  padding: 0.6rem 1.2rem;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  width: 70%;
+  font-size: 1.1rem;
+  font-weight: bold;
+}
+
+.contacto button:hover {
+  background-color: #2980b9;
+  transform: translateY(-2px);
+}
+
+.contacto input {
+    width: 70%;
+    height: 30px;
+    border-radius: 5px;
+    font-size: 18px;
+    background-color: #f5f5f5;
+}
+
+.contacto textarea {
+    width: 70%;
+    height: 40px;
+    border-radius: 5px;
+    font-size: 18px;
+    background-color: #f5f5f5;
+    resize: none;
+    font-family: inherit;
+}
+
+.contacto input[type="checkbox"] {
+    width: 20px;
+    height: 20px;
+}
+
+.contacto input.invalid,
+.contacto textarea.invalid {
+    border-color: #e74c3c !important;
+}
+
+/*
+.contacto input:valid,
+.contacto textarea:valid {
+  border-color: green;
+  border-width: 5px;
+}
+*/
+
+.contacto .error-detail {
+  color: #e74c3c;
+  font-size: 1em;
+  height: 1.2em;
+  margin-top: 4px;
+}
+
+.contacto .mensaje-ok {
+  color: #2ecc71;
+  font-weight: bold;
+  margin-top: 15px;
+  text-align: center;
+}

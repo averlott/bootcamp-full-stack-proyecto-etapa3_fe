@@ -1,0 +1,200 @@
+
+.carrito button {
+  margin: 15px 0;
+  background-color: #3498db;
+  color: white;
+  border: none;
+  padding: 0.6rem 0.9rem;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  width: 200px;
+  font-size: 1.1rem;
+  font-weight: bold;
+}
+
+.carrito button:hover {
+  background-color: #2980b9;
+  transform: translateY(-2px);
+}
+
+.carrito table button.btnBorrar {
+    width: 70%;
+}
+
+.carrito table button.btnIncDec {
+    width: 40px;
+    margin-left: 3px;
+}
+
+/* -------------------------------- */
+/*      Maquetado de la tabla       */
+/* -------------------------------- */
+
+.carrito .centrar {
+    text-align: center;
+}
+
+.carrito table {
+    border-collapse: collapse;
+    width: 80%;
+    margin: 20px auto;
+}
+
+.carrito th, td {
+    border: 1px solid black;
+    height: 30px;
+    padding: 10px;
+}
+
+.carrito th {
+    background-color: #575757;
+    text-transform: capitalize;
+    color: white;
+    font-weight: bold;
+    font-size: 1.1rem;  
+}
+
+.carrito td {
+  color: #689;
+  font-size: 0.9rem;
+  font-weight: bold;
+  margin: 0.5rem 0;
+  flex-grow: 1;
+}
+
+.carrito .table-responsive {
+    overflow: auto;
+}
+
+.carrito .table-responsive thead tr {
+    border: 1px solid black;
+}
+
+.carrito .table-responsive thead th {
+    border: none
+}
+
+.carrito .table-responsive tbody tr {
+    border: 1px solid black;
+}
+
+.carrito .table-responsive tbody th {
+    border: none
+}
+/*
+.carrito .total {
+    text-align: right;
+}
+*/
+
+.carrito table.buttonTable td {
+    border: none;
+}
+
+.carrito #wallet-container {
+    width: 25%;
+    margin: 40px auto;
+}
+
+.carrito .checkout-status {
+  width: 500px;
+}
+
+.carrito .checkout-status.aprobado th {
+  color: #2ecc71;
+}
+
+.carrito .checkout-status.rechazado th{
+  color: #e74c3c;
+}
+
+/* Comportamiento responsive */
+
+/* Corte visible para tablets */
+@media screen and (max-width: 768px) {
+  .carrito table {
+    min-width: 50%;
+  }
+
+  .carrito th, td {
+    padding: 10px;
+    font-size: 14px;
+  }
+
+  .carrito table button {
+
+    margin: 10px 0;
+    border-radius: 4px;
+    width: auto;
+    font-size: 0.9rem;
+  }
+
+  .carrito table.buttonTable td {
+    text-align: center;
+  }
+
+  .carrito table button.btnBorrar {
+        width: 70px;
+  }
+
+  .carrito table button.btnIncDec {
+        margin-left: 1px;
+  }
+
+  .carrito table img {
+        width: 80px;
+        height: 80px;
+  }
+
+  .carrito .checkout-status {
+    width: 350px;
+  }
+
+}
+
+/* Corte visible para celulares */
+@media screen and (max-width: 480px) {
+  .carrito table {
+    min-width: 30%;
+  }
+
+  .carrito th, td {
+    font-size: 8px;
+    padding: 6px;
+  }
+
+  .carrito table button {
+
+    margin: 10px 0;
+    border-radius: 4px;
+    width: auto;
+    font-size: 0.6rem;
+  }
+
+  .carrito table.buttonTable td {
+    text-align: center;
+  }
+
+  .carrito table button.btnBorrar {
+        width: 70px;
+  }
+
+  .carrito table button.btnIncDec {
+        margin-left: 1px;
+  }
+
+  .carrito table img {
+        width: 60px;
+        height: 60px;
+  }
+
+  .carrito .checkout-status {
+    width: 350px;
+  }
+    
+  .carrito td:nth-child(5),
+  .carrito th:nth-child(5) {
+    display: none;
+  }
+}
