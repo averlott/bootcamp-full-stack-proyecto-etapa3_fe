@@ -92,6 +92,10 @@
     border: none;
 }
 
+.carrito table.buttonTable button {
+    background-color: #575757;
+}
+
 .carrito #wallet-container {
     width: 25%;
     margin: 40px auto;
